@@ -11,6 +11,7 @@ Documentation for software published by Metatek Group (Pty) Ltd.
 | Product | Docs |
 |---|---|
 | [MetaPath](/metapath/) | Spline traversal toolkit for Unreal Engine 5 |
+| [MetaSnap](/metasnap/) | Precise vertex snapping for the Unreal Engine level editor |
 
 More products will be listed here as their documentation lands.
 
