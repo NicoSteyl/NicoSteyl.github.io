@@ -1,0 +1,11 @@
+title: Metatek Group — Documentation
+description: Product documentation for software by Metatek Group (Pty) Ltd.
+theme: minima
+show_downloads: false
+
+# Every page carries an explicit permalink, so links between pages are
+# site-absolute (see _internal/NEW-PROJECT.md for the convention).
+permalink: pretty
+
+kramdown:
+  syntax_highlighter: rouge
