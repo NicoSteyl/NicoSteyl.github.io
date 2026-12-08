@@ -57,7 +57,7 @@ These docs are the buyer-facing surface. Never copy in:
 - Internal handoff or architecture notes
 - Anything describing how a product was developed, or any predecessor product it was
   modelled on
-- Provenance discussion of any kind — including the words "clean room"
+- Provenance discussion of any kind
 - File paths from a development machine
 
 Keep that material in the project's `_reference/` folder. It is not published and not
