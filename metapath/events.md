@@ -4,8 +4,6 @@ title: Events
 permalink: /metapath/events/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # Events
 
 Event points are named triggers placed at a distance along the path. They fire when a

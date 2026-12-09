@@ -4,8 +4,6 @@ title: Installation
 permalink: /metapath/installation/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # Installation
 
 ## Requirements

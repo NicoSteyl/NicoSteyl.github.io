@@ -4,8 +4,6 @@ title: MetaSnap
 permalink: /metasnap/
 ---
 
-[Overview](/metasnap/) · [Installation](/metasnap/installation/) · [Usage](/metasnap/usage/) · [Settings](/metasnap/settings/) · [FAQ](/metasnap/faq/)
-
 # MetaSnap — Vertex Snapping for the Unreal Engine Level Editor
 
 ![MetaSnap]({{ "/metasnap/assets/metasnap-icon.png" | relative_url }})

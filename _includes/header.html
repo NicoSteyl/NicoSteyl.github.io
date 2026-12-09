@@ -1,0 +1,45 @@
+{%- comment -%}
+  Two rows of navigation, both derived from `products` in _config.yml:
+  the product tabs, then the sections of the product the reader is in.
+{%- endcomment -%}
+{%- assign current_index = nil -%}
+{%- for p in site.products -%}
+  {%- if page.url == p.url or page.url contains p.url -%}
+    {%- assign current_index = forloop.index0 -%}
+  {%- endif -%}
+{%- endfor -%}
+<header class="site-header" role="banner">
+  <div class="wrapper masthead">
+    <a class="brand" rel="author" href="{{ "/" | relative_url }}">
+      <span class="brand-name">{{ site.brand_name | default: site.title }}</span>
+      {%- if site.brand_label -%}
+      <span class="brand-label">{{ site.brand_label }}</span>
+      {%- endif -%}
+    </a>
+    {%- assign on_hub = false -%}
+    {%- if page.url == "/" -%}{%- assign on_hub = true -%}{%- endif -%}
+    <nav class="tabs" aria-label="Products">
+      <a class="tab{% if on_hub %} is-current{% endif %}"{% if on_hub %} aria-current="page"{% endif %} href="{{ "/" | relative_url }}">All products</a>
+      {%- for p in site.products -%}
+        {%- assign on = false -%}
+        {%- if forloop.index0 == current_index -%}{%- assign on = true -%}{%- endif -%}
+        <a class="tab{% if on %} is-current{% endif %}"{% if on %} aria-current="page"{% endif %} href="{{ p.url | relative_url }}">{{ p.name }}</a>
+      {%- endfor -%}
+    </nav>
+  </div>
+  {%- if current_index != nil -%}
+    {%- assign product = site.products[current_index] -%}
+    <div class="subbar">
+      <div class="wrapper subbar-inner">
+        <a class="subbar-title" href="{{ product.url | relative_url }}">{{ product.name }}</a>
+        <nav class="sections" aria-label="{{ product.name }} sections">
+          {%- for s in product.nav -%}
+            {%- assign on = false -%}
+            {%- if page.url == s.url -%}{%- assign on = true -%}{%- endif -%}
+            <a class="section{% if on %} is-current{% endif %}"{% if on %} aria-current="page"{% endif %} href="{{ s.url | relative_url }}">{{ s.title }}</a>
+          {%- endfor -%}
+        </nav>
+      </div>
+    </div>
+  {%- endif -%}
+</header>

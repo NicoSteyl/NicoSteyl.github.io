@@ -4,8 +4,6 @@ title: MetaPath
 permalink: /metapath/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # MetaPath — Spline Traversal Toolkit for Unreal Engine 5
 
 ![MetaPath]({{ "/metapath/assets/metapath-icon.png" | relative_url }})

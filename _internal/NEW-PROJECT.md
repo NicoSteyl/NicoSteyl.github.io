@@ -7,8 +7,10 @@ local toolchain, so a page can be corrected minutes after it is noticed.
 ## Layout
 
 ```
-_config.yml           Jekyll config (theme: minima, permalink: pretty)
+_config.yml           Jekyll config (theme: minima, permalink: pretty, product nav)
 README.md             hub page, links every product
+_includes/            repo overrides of minima's head, header and footer
+assets/css/docs.css   styles for that chrome, and nothing else
 <product>/            one folder per product, self-contained
 ├── index.md          product landing page
 ├── <topic>.md        one page per topic
@@ -38,9 +40,36 @@ Use a lowercase folder name with no separators — the folder name **is** the UR
    file, so a `.md` link 404s on the published site. This is the one convention most worth
    remembering.
 4. Reference images with `{{ "/<product>/assets/<file>" | relative_url }}`.
-5. Copy the nav line from an existing page and keep it at the top of every page in the
-   product.
-6. Add the product to the table in the root `README.md`.
+5. Register the product once in `_config.yml`, under `products:`: the tab label and a
+   `nav:` list of its sections in reading order. The header builds both rows from that
+   list — the product tabs, then the sections of the product being read — so pages carry
+   no navigation of their own. Adding a page without adding it to `nav:` leaves it
+   unreachable from the header.
+6. Add the product to the table in the root `README.md` too, so the hub page lists it.
+7. Never change or drop a `permalink`, and do not rename a product folder. These URLs are
+   printed in the shipped software, in store listings and in support replies, so the
+   permalink is a contract rather than a detail. If a page genuinely has to move, leave a
+   stub at the old path that points at the new one (GitHub Pages supports
+   `jekyll-redirect-from`, or write the stub by hand with the old `permalink`).
+
+## Site chrome
+
+The header and footer are repo-level overrides of minima's includes, not theme settings —
+`_config.yml` cannot express them:
+
+| File | What it does |
+|---|---|
+| `_includes/head.html` | minima's head, plus `assets/css/docs.css` |
+| `_includes/header.html` | brand block, product tabs, and the section row of the current product |
+| `_includes/footer.html` | product links plus the company registration line |
+| `assets/css/docs.css` | the styling for all of the above, and the offset headings need under a sticky header |
+
+minima 2.5.1 is what GitHub Pages builds with, and it has no `custom-head.html` hook —
+which is why `head.html` is copied here instead of patched. Keep its `{%- seo -%}` and
+`{%- feed_meta -%}` lines when editing it.
+
+The site is served from the repository's user site, so paths are site-absolute with no
+baseurl; `relative_url` keeps that working if it ever moves to a project page.
 
 ## Where the content comes from
 

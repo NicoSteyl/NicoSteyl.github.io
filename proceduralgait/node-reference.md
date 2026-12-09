@@ -4,8 +4,6 @@ title: Node Reference
 permalink: /proceduralgait/node-reference/
 ---
 
-[Overview](/proceduralgait/) · [Installation](/proceduralgait/installation/) · [Usage](/proceduralgait/usage/) · [Node Reference](/proceduralgait/node-reference/) · [FAQ](/proceduralgait/faq/)
-
 # AnimGraph Node Reference
 
 Every property exposed on the **Procedural Gait** node, grouped by the category the details panel

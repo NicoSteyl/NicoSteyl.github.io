@@ -4,8 +4,6 @@ title: Installation
 permalink: /metasnap/installation/
 ---
 
-[Overview](/metasnap/) · [Installation](/metasnap/installation/) · [Usage](/metasnap/usage/) · [Settings](/metasnap/settings/) · [FAQ](/metasnap/faq/)
-
 # Installation
 
 ## Requirements

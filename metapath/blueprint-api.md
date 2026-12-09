@@ -4,8 +4,6 @@ title: Blueprint API
 permalink: /metapath/blueprint-api/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # Blueprint API
 
 Everything below is Blueprint-visible. Nodes are grouped by the palette category they

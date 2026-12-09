@@ -4,8 +4,6 @@ title: Editing tools
 permalink: /metapath/editing-tools/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # Editing tools
 
 The `MetaPathEditor` module exists so you never have to type a distance number into a

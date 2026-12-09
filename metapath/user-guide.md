@@ -4,8 +4,6 @@ title: User guide
 permalink: /metapath/user-guide/
 ---
 
-[Overview](/metapath/) · [Installation](/metapath/installation/) · [User guide](/metapath/user-guide/) · [Editing tools](/metapath/editing-tools/) · [Events](/metapath/events/) · [Blueprint API](/metapath/blueprint-api/)
-
 # User guide
 
 ## The two components

@@ -1,0 +1,14 @@
+<footer class="site-footer">
+  <div class="wrapper">
+    <nav class="footer-nav" aria-label="Products">
+      <a href="{{ "/" | relative_url }}">All products</a>
+      {%- for p in site.products -%}
+      <a href="{{ p.url | relative_url }}">{{ p.name }}</a>
+      {%- endfor -%}
+      {%- if site.company_url -%}
+      <a href="{{ site.company_url }}">{{ site.company_url | remove: "https://" }}</a>
+      {%- endif -%}
+    </nav>
+    <p class="footer-legal">{{ site.company_name }}{% if site.company_registration %} — registered {{ site.company_registration }}{% endif %}{% if site.company_url %} — <a href="{{ site.company_url }}">{{ site.company_url | remove: "https://" }}</a>{% endif %}</p>
+  </div>
+</footer>

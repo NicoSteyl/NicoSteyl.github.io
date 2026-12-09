@@ -15,7 +15,3 @@ Documentation for software published by Metatek Group (Pty) Ltd.
 | [Procedural Gait](/proceduralgait/) | Procedural foot placement and body compensation for legged characters in Unreal Engine 5 |
 
 More products will be listed here as their documentation lands.
-
----
-
-Metatek Group (Pty) Ltd — registered K2022297095 — [metatek.co.za](https://metatek.co.za)

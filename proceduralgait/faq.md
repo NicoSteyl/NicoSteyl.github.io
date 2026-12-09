@@ -4,8 +4,6 @@ title: FAQ
 permalink: /proceduralgait/faq/
 ---
 
-[Overview](/proceduralgait/) · [Installation](/proceduralgait/installation/) · [Usage](/proceduralgait/usage/) · [Node Reference](/proceduralgait/node-reference/) · [FAQ](/proceduralgait/faq/)
-
 # FAQ
 
 ## Does Procedural Gait end up in my shipped game?

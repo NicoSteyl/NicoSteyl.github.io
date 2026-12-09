@@ -4,8 +4,6 @@ title: Usage
 permalink: /proceduralgait/usage/
 ---
 
-[Overview](/proceduralgait/) · [Installation](/proceduralgait/installation/) · [Usage](/proceduralgait/usage/) · [Node Reference](/proceduralgait/node-reference/) · [FAQ](/proceduralgait/faq/)
-
 # Usage
 
 ## Adding the node

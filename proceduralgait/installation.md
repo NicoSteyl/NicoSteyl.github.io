@@ -4,8 +4,6 @@ title: Installation
 permalink: /proceduralgait/installation/
 ---
 
-[Overview](/proceduralgait/) · [Installation](/proceduralgait/installation/) · [Usage](/proceduralgait/usage/) · [Node Reference](/proceduralgait/node-reference/) · [FAQ](/proceduralgait/faq/)
-
 # Installation
 
 ## Requirements

@@ -4,8 +4,6 @@ title: Settings
 permalink: /metasnap/settings/
 ---
 
-[Overview](/metasnap/) · [Installation](/metasnap/installation/) · [Usage](/metasnap/usage/) · [Settings](/metasnap/settings/) · [FAQ](/metasnap/faq/)
-
 # Settings
 
 Open **Edit → Project Settings → Plugins → MetaSnap**. The section is titled **MetaSnap**

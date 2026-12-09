@@ -9,3 +9,61 @@ permalink: pretty
 
 kramdown:
   syntax_highlighter: rouge
+
+# Header brand block.
+brand_name: Metatek Group
+brand_label: Documentation
+
+# Printed in the footer of every page.
+company_name: Metatek Group (Pty) Ltd
+company_registration: K2022297095
+company_url: https://metatek.co.za
+
+# Site navigation, one entry per product, in display order. `name` is the tab in
+# the top row, `nav` is the section row shown while inside that product. The URLs
+# here must match the `permalink` of each page — they are the same links the
+# software itself points at, so never rename one without a redirect.
+products:
+  - name: MetaPath
+    url: /metapath/
+    nav:
+      - title: Overview
+        url: /metapath/
+      - title: Installation
+        url: /metapath/installation/
+      - title: User guide
+        url: /metapath/user-guide/
+      - title: Editing tools
+        url: /metapath/editing-tools/
+      - title: Events
+        url: /metapath/events/
+      - title: Blueprint API
+        url: /metapath/blueprint-api/
+
+  - name: MetaSnap
+    url: /metasnap/
+    nav:
+      - title: Overview
+        url: /metasnap/
+      - title: Installation
+        url: /metasnap/installation/
+      - title: Usage
+        url: /metasnap/usage/
+      - title: Settings
+        url: /metasnap/settings/
+      - title: FAQ
+        url: /metasnap/faq/
+
+  - name: Procedural Gait
+    url: /proceduralgait/
+    nav:
+      - title: Overview
+        url: /proceduralgait/
+      - title: Installation
+        url: /proceduralgait/installation/
+      - title: Usage
+        url: /proceduralgait/usage/
+      - title: Node Reference
+        url: /proceduralgait/node-reference/
+      - title: FAQ
+        url: /proceduralgait/faq/

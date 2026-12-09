@@ -1,0 +1,261 @@
+/*
+  Site chrome: the two-row header, the footer, and the spacing that goes with a
+  sticky header. Page content is left to minima. This file is loaded after
+  assets/main.css (see _includes/head.html), so these rules win.
+*/
+
+:root {
+  --mast-bg: #1b2733;
+  --mast-fg: #ffffff;
+  --mast-dim: #aebccb;
+  --mast-hover: rgba(255, 255, 255, 0.09);
+  --mast-current: rgba(255, 255, 255, 0.17);
+  --chrome-line: #dce2e8;
+  --chrome-bg: #ffffff;
+  --ink: #16202b;
+  --muted: #4c5a68;
+  --link: #2a7ae2;
+  --mast-h: 52px;
+  --sub-h: 40px;
+}
+
+/* ---------- top row: brand + product tabs ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  min-height: 0;
+  border-top: 0;
+  border-bottom: 0;
+  background: var(--mast-bg);
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 24px;
+  min-height: var(--mast-h);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  flex: 0 0 auto;
+  gap: 10px;
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+.brand,
+.brand:visited {
+  color: var(--mast-fg);
+}
+
+.brand:hover {
+  color: var(--mast-fg);
+  text-decoration: none;
+}
+
+.brand-name {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.brand-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--mast-dim);
+}
+
+.tabs {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 2px;
+}
+
+.tab,
+.tab:visited {
+  color: var(--mast-dim);
+  font-size: 14.5px;
+  line-height: 1.2;
+  padding: 7px 11px;
+  border-radius: 4px;
+}
+
+.tab:hover {
+  color: var(--mast-fg);
+  background: var(--mast-hover);
+  text-decoration: none;
+}
+
+.tab.is-current {
+  color: var(--mast-fg);
+  background: var(--mast-current);
+}
+
+/* ---------- second row: sections of the current product ---------- */
+
+.subbar {
+  background: var(--chrome-bg);
+  border-bottom: 1px solid var(--chrome-line);
+}
+
+.subbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+  min-height: var(--sub-h);
+}
+
+.subbar-title,
+.subbar-title:visited {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.subbar-title:hover {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.sections {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 2px;
+  border-left: 1px solid var(--chrome-line);
+  padding-left: 16px;
+}
+
+.section,
+.section:visited {
+  color: var(--muted);
+  font-size: 14px;
+  padding: 6px 9px;
+  border-radius: 4px;
+}
+
+.section:hover {
+  color: var(--ink);
+  background: #eef2f6;
+  text-decoration: none;
+}
+
+.section.is-current {
+  color: var(--link);
+  font-weight: 600;
+  background: #eaf1fa;
+}
+
+/* ---------- content offset for a sticky header ---------- */
+
+.page-content {
+  padding: 24px 0 48px;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.page-content h4 {
+  scroll-margin-top: calc(var(--mast-h) + var(--sub-h) + 18px);
+}
+
+/* ---------- footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--chrome-line);
+  background: #f6f8fa;
+  padding: 20px 0 26px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-nav a,
+.footer-nav a:visited {
+  color: var(--muted);
+}
+
+.footer-nav a:hover {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.footer-legal {
+  margin: 0;
+  font-size: 13px;
+  color: #6a7683;
+}
+
+/* ---------- narrow screens: each row drops below the one before it ---------- */
+
+@media screen and (max-width: 720px) {
+  :root {
+    --mast-h: 46px;
+    --sub-h: 36px;
+  }
+
+  /* Rows wrap here, so the header is too tall to keep pinned on a phone. */
+  .site-header {
+    position: static;
+  }
+
+  .page-content h1,
+  .page-content h2,
+  .page-content h3,
+  .page-content h4 {
+    scroll-margin-top: 14px;
+  }
+
+  .masthead {
+    gap: 4px 16px;
+    padding-bottom: 6px;
+  }
+
+  .brand-name {
+    font-size: 17px;
+  }
+
+  .brand-label {
+    display: none;
+  }
+
+  .tabs {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+  }
+
+  .tab {
+    padding: 6px 9px;
+    font-size: 14px;
+  }
+
+  .subbar-inner {
+    gap: 2px 12px;
+  }
+
+  .sections {
+    flex: 1 1 100%;
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .section {
+    padding: 5px 8px;
+  }
+}

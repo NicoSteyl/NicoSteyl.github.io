@@ -4,8 +4,6 @@ title: Procedural Gait
 permalink: /proceduralgait/
 ---
 
-[Overview](/proceduralgait/) · [Installation](/proceduralgait/installation/) · [Usage](/proceduralgait/usage/) · [Node Reference](/proceduralgait/node-reference/) · [FAQ](/proceduralgait/faq/)
-
 # Procedural Gait — Procedural Foot Placement for Legged Characters in Unreal Engine
 
 ![Procedural Gait]({{ "/proceduralgait/assets/proceduralgait-icon.png" | relative_url }})

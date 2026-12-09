@@ -4,8 +4,6 @@ title: Usage
 permalink: /metasnap/usage/
 ---
 
-[Overview](/metasnap/) · [Installation](/metasnap/installation/) · [Usage](/metasnap/usage/) · [Settings](/metasnap/settings/) · [FAQ](/metasnap/faq/)
-
 # Usage
 
 ## Turning the mode on

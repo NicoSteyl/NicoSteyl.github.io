@@ -4,8 +4,6 @@ title: FAQ
 permalink: /metasnap/faq/
 ---
 
-[Overview](/metasnap/) · [Installation](/metasnap/installation/) · [Usage](/metasnap/usage/) · [Settings](/metasnap/settings/) · [FAQ](/metasnap/faq/)
-
 # FAQ
 
 ## Does MetaSnap end up in my game?
